@@ -1,0 +1,29 @@
+Objective: To master the basic principles of functional programming in JavaScript, learn how to create pure functions, and use higher-order functions.
+
+Assignment:
+
+Develop a set of pure functions for working with arrays:
+
+A function that takes an array of numbers and returns a new array containing only even numbers.
+
+A function that takes an array of numbers and returns a new array containing the squares of these numbers.
+
+A function that takes an array of objects and returns a new array containing only objects with a certain property.
+
+A function that takes an array of numbers and returns their sum.
+
+Create a higher-order function that takes a function and an array as arguments and applies the function to each element of the array, returning a new array with the results.
+
+Using the functions you developed, perform the following mathematical operations:
+
+Find the sum of the squares of all even numbers in a given array.
+
+Find the arithmetic mean of all numbers greater than a given value in a given array of objects.
+
+Requirements:
+
+All functions must be pure, meaning they must have no side effects and always return the same result given the same arguments.
+
+Use arrow functions and other modern JavaScript features.
+
+Code must be well-formatted and easy to read.
